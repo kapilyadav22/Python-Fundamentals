@@ -1,3 +1,5 @@
-# Dependencies for lessons 13 and 14 only.
+# Typing and Pydantic notebooks (Python 3.10+).
 pydantic>=2.12,<3
 jupyterlab>=4,<5
+# Optional static-checking exercises use a separate practice.py file.
+mypy>=1.15,<2
